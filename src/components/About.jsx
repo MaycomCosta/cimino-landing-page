@@ -71,7 +71,7 @@ function About() {
 
   return (
     <AboutSection id="about">
-      <AboutImage src="../../public/assets/IMG2.jpg" alt="Foto do Escritório" />
+      <AboutImage src="/assets/IMG2.jpg" alt="Foto do Escritório" />
       <AboutContent>
         <AboutTitle>Sobre Nós</AboutTitle>
         <AboutText>{bio}</AboutText>

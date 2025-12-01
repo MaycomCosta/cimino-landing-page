@@ -56,10 +56,7 @@ function Header() {
   return (
     <HeaderContainer>
       <a href="#home">
-        <Logo
-          src="../../public/assets/IMGLOGO.png"
-          alt="Logo Cimino Advocacia"
-        />
+        <Logo src="/assets/IMGLOGO.png" alt="Logo Cimino Advocacia" />
       </a>
       <Nav>
         <NavLink href="#services">Serviços</NavLink>

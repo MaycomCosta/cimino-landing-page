@@ -73,7 +73,7 @@ function Hero() {
 
   return (
     <HeroSection id="home">
-      <HeroImage src="../../public/assets/IMG1.jpg" alt="Imagem de Advocacia" />
+      <HeroImage src="/assets/IMG1.jpg" alt="Imagem de Advocacia" />
       <Headline>{slogan}</Headline>
       <Subtext>{bio}</Subtext>
       <CTAButton
